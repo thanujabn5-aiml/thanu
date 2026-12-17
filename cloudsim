@@ -1,1 +1,168 @@
+1. Aim
+To create a 3D humanoid model using Blender, add an armature (bones), connect the bones to the model and create a simple walking animation using keyframes.
+2. Software required
+- Blender
+- Computer or laptop
+- Keyboard and mouse
+3. Procedure
+Phase 1: Creating the humanoid body
+Step 1: Open Blender
+1. Open Blender.
+2. Select General.
+3. Delete the default cube by selecting it and pressing X.
+4. Select Delete.
+Step 2: Create the chest
+1. Press Shift + A.
+2. Select Mesh → Cube.
+3. Press S to resize it.
+4. Make it a rectangular shape.
+5. Position it at the centre.
+Step 3: Create the head
+1. Press Shift + A → Mesh → UV Sphere.
+2. Reduce its size using S.
+3. Move it above the chest using G → Z.
+Step 4: Create the neck
+1. Add a cube.
+2. Reduce its size.
+3. Place it between the head and chest.
+Step 5: Create the arms
+1. Add a cube.
+2. Resize it into a long, thin shape.
+3. Place it on the right side of the chest.
+4. Duplicate it using Shift + D.
+5. Move the duplicate to the left side.
+Step 6: Create the legs
+1. Add a cube.
+2. Resize it into a long rectangular shape.
+3. Place it below the chest.
+4. Duplicate it.
+5. Move the duplicate to the other side.
+itch.io
 
+
+Phase 2: Creating the skeleton
+Step 7: Add an armature
+1. Go to Object Mode.
+2. Press Shift + A.
+3. Select Armature → Single Bone.
+4. Position the bone inside the body.
+5. Select Armature Data Properties and enable In Front under Viewport Display.
+Step 8: Create the spine and head bones
+1. Select the armature.
+2. Press Tab to enter Edit Mode.
+3. Select the top endpoint of the first bone.
+4. Press E to extrude a new bone upwards.
+5. Repeat to create the upper spine and head bones.
+Step 9: Create the arm bones
+1. Select the shoulder joint.
+2. Press E to extrude a bone towards the right shoulder and arm.
+3. Continue extruding to create the forearm.
+4. Select the original shoulder joint.
+5. Extrude bones towards the left arm.
+Step 10: Create the leg bones
+1. Select the hip joint.
+2. Press E to extrude the right thigh bone downwards.
+3. Extrude again to create the lower leg.
+4. Repeat from the hip joint towards the left leg.
+blender.stackexchange.com
+
+
+Important: Use Front View (1 on the main keyboard if available, or View → Viewpoint → Front) to position the bones correctly. Select the bone endpoint, not the whole bone, before extruding.
+Phase 3: Connecting the skeleton to the body (Rigging)
+Step 11: Join the body and armature
+1. Return to Object Mode using Tab.
+2. Select the humanoid body.
+3. Hold Shift and select the armature last.
+4. Press Ctrl + P.
+5. Select Armature Deform → With Automatic Weights.
+This connects the bones to the body so that the body moves when the bones move. 
+Blender Manual+1
+
+
+Step 12: Test the bones
+1. Select the armature.
+2. Change Object Mode to Pose Mode.
+3. Select the right arm bone.
+4. Press R and rotate it slightly.
+5. Check whether the arm moves with the bone.
+6. Repeat with the leg bone.
+blender.stackexchange.com
+
+
+Phase 4: Creating animation using keyframes
+Step 13: Set the first keyframe
+1. Select the armature.
+2. Enter Pose Mode.
+3. Press A to select all bones.
+4. Press Alt + R to reset their rotations.
+5. Set the timeline frame to 1.
+6. Move the mouse over the 3D Viewport.
+7. Press I and select LocRotScale from the keyframe menu.
+Step 14: Create the second pose
+1. Change the timeline frame to 13.
+2. Select the right leg bone and rotate it slightly forward.
+3. Rotate the left leg bone slightly backward.
+4. Move the arms in opposite directions.
+5. Press A.
+6. Press I and select LocRotScale.
+Step 15: Create the third pose
+1. Change the frame to 25.
+2. Rotate the right and left legs in opposite directions from the previous pose.
+3. Move the arms in the opposite directions too.
+4. Press A.
+5. Press I and select LocRotScale.
+Step 16: Complete the animation
+1. Change the frame to 37.
+2. Return all bones to the original pose.
+3. Press A.
+4. Press I → LocRotScale.
+5. Set the End Frame to 37.
+nicepng.com
+
+
+Step 17: Play the animation
+1. Move the timeline to frame 1.
+2. Press Spacebar.
+3. Observe the humanoid walking animation.
+4. Press Spacebar again to stop.
+Keyframes store the bone positions and rotations at different frames, allowing Blender to generate movement between them. 
+Blender 4.5 LTS Manual+2
+
+
+Step 18: Save the project
+1. Press Ctrl + Shift + S.
+2. Enter the filename Humanoid.blend.
+3. Select the folder.
+4. Click Save As.
+4. Algorithm
+1. Start Blender.
+2. Create a humanoid using mesh objects.
+3. Add an armature.
+4. Create head, spine, arm and leg bones.
+5. Connect the armature to the body using automatic weights.
+6. Enter Pose Mode.
+7. Insert keyframes at different frames.
+8. Play the animation.
+9. Save the project.
+10. Stop.
+5. Expected Output
+blenderartists.org
+
+
+A 3D humanoid character with a complete body structure, skeleton and basic walking animation.
+6. Result
+Successfully created a 3D humanoid model using Blender, added an armature, connected bones using automatic weights and created a walking animation using keyframes.
+Important shortcuts for your lab exam
+Shortcut	Function
+Shift + A	Add objects
+S	Scale
+G	Move
+R	Rotate
+E	Extrude bones
+Tab	Change mode
+Ctrl + P	Parent / connect
+A	Select all
+I	Insert keyframe
+Alt + R	Reset rotation
+Spacebar	Play animation
+Ctrl + Shift + S	Save project
